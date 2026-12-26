@@ -1,0 +1,6 @@
+{
+  "name": "GlassStream",
+  "description": "Liquid Glass streaming hub for movies, TV series, anime, and cartoons powered by TMDb metadata, CloudStream-style Media3 ExoPlayer, and a remote multi-provider API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

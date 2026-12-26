@@ -1,0 +1,44 @@
+{
+  "name": "DFLIX + CircleFTP Providers",
+  "version": "1.5.2",
+  "providers": [
+    {
+      "id": "dflix:dflix-cloud",
+      "name": "DFLIX Cloud",
+      "description": "Direct DFLIX streams with quality, size, codec, and language details",
+      "version": "1.4.4",
+      "author": "Razin",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "dflix/providers/dflix.js",
+      "enabled": true,
+      "formats": [
+        "direct"
+      ],
+      "logo": null,
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "dflix:circleftp",
+      "name": "CircleFTP",
+      "description": "Direct CircleFTP movie and episode streams matched by exact title, year, and media type",
+      "version": "1.0.1",
+      "author": "Razin",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "dflix/providers/circleftp.js",
+      "enabled": true,
+      "formats": [
+        "direct"
+      ],
+      "logo": null,
+      "contentLanguage": []
+    }
+  ]
+}

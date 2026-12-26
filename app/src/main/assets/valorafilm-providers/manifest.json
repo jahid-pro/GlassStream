@@ -1,0 +1,6 @@
+{
+  "name": "ValoraFilm Providers (Vega Format - Incompatible)",
+  "version": "0.0.0-incompatible",
+  "compatibilityNote": "Upstream B7ByteMe/valorafilm-providers uses multi-file Vega/Cloudstream modules exporting getStream({link,type,signal,providerContext}) in dist/<name>/stream.js rather than Nuvio single-file getStreams(tmdbId,mediaType,season,episode). Not registered as active Nuvio providers.",
+  "providers": []
+}

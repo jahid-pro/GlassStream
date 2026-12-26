@@ -1,0 +1,927 @@
+{
+  "manifestVersion": 1,
+  "name": "Nuvio Providers (yoruix)",
+  "version": "1.0.0",
+  "providers": [
+    {
+      "id": "nuvio-4khdhub",
+      "name": "4KHDHub (Nuvio)",
+      "description": "4KHDHub direct links",
+      "version": "1.0.2",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/4khdhub.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.click&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "4khdhub"
+      ]
+    },
+    {
+      "id": "nuvio-allmovieland",
+      "name": "AllMovieLand (Nuvio)",
+      "description": "AllMovieLand streaming provider with multi-language support",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/allmovieland.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=allmovieland.one&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "allmovieland"
+      ]
+    },
+    {
+      "id": "nuvio-animekai",
+      "name": "animekai (Nuvio)",
+      "description": "Yoruix Nuvio provider: animekai",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/animekai.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "animekai"
+      ]
+    },
+    {
+      "id": "nuvio-animepahe",
+      "name": "AnimePahe (Nuvio)",
+      "description": "AnimePahe (Sub/Dub)",
+      "version": "1.0.1",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/animepahe.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=animepahe.ru&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "animepahe"
+      ]
+    },
+    {
+      "id": "nuvio-anizone",
+      "name": "AniZone (Nuvio)",
+      "description": "AniZone high-quality anime streaming with multi-audio and soft subtitles",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/anizone.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://anizone.to/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "anizone"
+      ]
+    },
+    {
+      "id": "nuvio-castle",
+      "name": "Castle (Nuvio)",
+      "description": "Multi Lang provider",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/castle.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://static.hbayy.com/simple-blog-13/prod/_nuxt/big-logo.DESZ4mBj.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "castle"
+      ]
+    },
+    {
+      "id": "nuvio-cinemacity",
+      "name": "CinemaCity (Nuvio)",
+      "description": "CinemaCity (Multi-Language)",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/cinemacity.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinema-city.pl&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "id",
+        "pl",
+        "ar"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "cinemacity"
+      ]
+    },
+    {
+      "id": "nuvio-cinevibe",
+      "name": "Cinevibe (Nuvio)",
+      "description": "Cinevibe (Movies)",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "nuvio/providers/cinevibe.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cinevibe.online&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "cinevibe"
+      ]
+    },
+    {
+      "id": "nuvio-dahmermovies",
+      "name": "DahmerMovies (Nuvio)",
+      "description": "Dahmer Movies streaming service. Can be slow at times to fetch and stream. Only use if needed.",
+      "version": "1.0.2",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/dahmermovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://image.similarpng.com/file/similarpng/very-thumbnail/2021/05/Letter-D-logo-design-template-with-geometric-shape-style-on-transparent-background-PNG.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "dahmermovies"
+      ]
+    },
+    {
+      "id": "nuvio-dooflix",
+      "name": "DooFlix (Nuvio)",
+      "description": "Fast streaming provider with direct TMDB integration",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/dooflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=dooflix.org&sz=128",
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "dooflix"
+      ]
+    },
+    {
+      "id": "nuvio-dvdplay",
+      "name": "DVDPlay (Nuvio)",
+      "description": "DVDPlay direct download links with HubCloud extraction",
+      "version": "1.0.2",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/dvdplay.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=dvdplay.com&sz=128",
+      "contentLanguage": [
+        "mal",
+        "tam",
+        "hin"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "dvdplay"
+      ]
+    },
+    {
+      "id": "nuvio-hdhub4u",
+      "name": "HDHub4u (Nuvio)",
+      "description": "Direct links from HDHub4u with high-speed download support",
+      "version": "1.1.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new6.hdhub4u.fo&sz=128",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "hdhub4u"
+      ]
+    },
+    {
+      "id": "nuvio-hianime",
+      "name": "HiAnime (Nuvio)",
+      "description": "HiAnime multi-server anime streaming with real-time mapping and subtitles",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/hianime.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hianime.to&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "hianime"
+      ]
+    },
+    {
+      "id": "nuvio-kurage",
+      "name": "Kurage (Nuvio)",
+      "description": "Kurage.live anime streaming with tRPC API and multi-server proxy support",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/kurage.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://kurage.live/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "kurage"
+      ]
+    },
+    {
+      "id": "nuvio-mallumv",
+      "name": "MalluMV (Nuvio)",
+      "description": "MalluMV direct links with support for Tamil, Telugu, Hindi, Malayalam, and Kannada movies",
+      "version": "1.0.1",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "nuvio/providers/mallumv.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://mallumv.life/favicon.ico",
+      "contentLanguage": [
+        "ta",
+        "te",
+        "hi",
+        "ml",
+        "kn"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "mallumv"
+      ]
+    },
+    {
+      "id": "nuvio-movieblast",
+      "name": "MovieBlast (Nuvio)",
+      "description": "Direct links via MovieBlast API with multi-language support",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/movieblast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/movieblast.png",
+      "contentLanguage": [
+        "te",
+        "hi",
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "movieblast"
+      ]
+    },
+    {
+      "id": "nuvio-moviebox",
+      "name": "MovieBox (Nuvio)",
+      "description": "MovieBox streaming with multiple language support (DASH + MP4)",
+      "version": "1.1.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/moviebox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mpd"
+      ],
+      "logo": "https://moviebox.ph/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hin",
+        "tam",
+        "tel"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "moviebox"
+      ]
+    },
+    {
+      "id": "nuvio-moviesdrive",
+      "name": "MoviesDrive (Nuvio)",
+      "description": "MoviesDrive streaming with HubCloud and Google Drive extraction",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesdrives.my&sz=128",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "moviesdrive"
+      ]
+    },
+    {
+      "id": "nuvio-moviesmod",
+      "name": "MoviesMod (Nuvio)",
+      "description": "Movie and TV show streams from MoviesMod with multiple quality options",
+      "version": "1.0.1",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/moviesmod.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=moviesmod.farm&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "moviesmod"
+      ]
+    },
+    {
+      "id": "nuvio-mycima",
+      "name": "MyCima (Nuvio)",
+      "description": "Arabic streaming provider with movies, series and anime",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/mycima.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=wecima.show&sz=128",
+      "contentLanguage": [
+        "ar"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "mycima"
+      ]
+    },
+    {
+      "id": "nuvio-netmirror",
+      "name": "NetMirror (Nuvio)",
+      "description": "Streaming links from netmirror. Automatically disabled on iOS due to compatibility issues.",
+      "version": "1.0.3",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/netmirror.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://net22.cc/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "netmirror"
+      ]
+    },
+    {
+      "id": "nuvio-reanime",
+      "name": "reanime (Nuvio)",
+      "description": "Yoruix Nuvio provider: reanime",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/reanime.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "reanime"
+      ]
+    },
+    {
+      "id": "nuvio-showbox",
+      "name": "ShowBox (Nuvio)",
+      "description": "ShowBox streaming with multiple quality options and versions",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/showbox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://raw.githubusercontent.com/tapframe/nuvio-providers/main/Assets/Logo-2.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "showbox"
+      ]
+    },
+    {
+      "id": "nuvio-streamflix",
+      "name": "StreamFlix (Nuvio)",
+      "description": "Direct links via StreamFlix API",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/streamflix.js",
+      "enabled": false,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://streamflix.app/assets/images/logo-text-148x72.png",
+      "contentLanguage": [
+        "en",
+        "hin"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "streamflix"
+      ]
+    },
+    {
+      "id": "nuvio-uhdmovies",
+      "name": "UHDMovies (Nuvio)",
+      "description": "UHD Movies streaming with multiple resolution",
+      "version": "1.2.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/uhdmovies.js",
+      "enabled": true,
+      "formats": [
+        "mkv"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.pink&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "uhdmovies"
+      ]
+    },
+    {
+      "id": "nuvio-videasy",
+      "name": "VIDEASY (Nuvio)",
+      "description": "VideoEasy streaming with multiple server support and languages",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/videasy.js",
+      "enabled": false,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://www.videasy.net/logo.png",
+      "contentLanguage": [
+        "en",
+        "de",
+        "it",
+        "fr",
+        "hi",
+        "es",
+        "pt"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "videasy"
+      ]
+    },
+    {
+      "id": "nuvio-vidlink",
+      "name": "Vidlink (Nuvio)",
+      "description": "Vidlink streaming with encrypted TMDB ID support for movies and TV shows",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/vidlink.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://vidlink.pro/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "vidlink"
+      ]
+    },
+    {
+      "id": "nuvio-vidnest-anime",
+      "name": "VidnestAnime (Nuvio)",
+      "description": "Vidnest anime streaming with TMDB→AniList mapping and 5 servers (hindi, satoru, miko, pahe, anya)",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "nuvio/providers/vidnest-anime.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ja"
+      ],
+      "category": "anime",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "vidnest-anime"
+      ]
+    },
+    {
+      "id": "nuvio-vidnest",
+      "name": "Vidnest (Nuvio)",
+      "description": "Vidnest streaming with encrypted AES-GCM sources",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/vidnest.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://vidnest.fun/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "vidnest"
+      ]
+    },
+    {
+      "id": "nuvio-vidrock",
+      "name": "vidrock (Nuvio)",
+      "description": "Yoruix Nuvio provider: vidrock",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/vidrock.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "vidrock"
+      ]
+    },
+    {
+      "id": "nuvio-vixsrc",
+      "name": "Vixsrc (Nuvio)",
+      "description": "Vixsrc M3U8 streaming with auto quality selection",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/vixsrc.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://vixsrc.to/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "vixsrc"
+      ]
+    },
+    {
+      "id": "nuvio-xprime",
+      "name": "xprime (Nuvio)",
+      "description": "Yoruix Nuvio provider: xprime",
+      "version": "1.0.0",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/xprime.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": null,
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "xprime"
+      ]
+    },
+    {
+      "id": "nuvio-yflix",
+      "name": "YFlix (Nuvio)",
+      "description": "YFlix streaming",
+      "version": "1.1.2",
+      "author": "yoruix/nuvio-providers",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "nuvio/providers/yflix.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://yflix.to/assets/uploads/2f505f3de3c99889c1a72557f3e3714fc0c457b0.png",
+      "contentLanguage": [
+        "en"
+      ],
+      "category": "general",
+      "maxResolution": "1080p",
+      "tags": [
+        "NuvioRepo",
+        "yflix"
+      ]
+    }
+  ]
+}
